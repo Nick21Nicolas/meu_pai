@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dia dos Pais - Meu Pai </title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <i class="fas fa-code"></i>
+                <span>Dia dos Pais</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#programming">Programação</a></li>
+                <li><a href="#inspirations">Inspirações</a></li>
+                <li><a href="#father">Homenagem</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="highlight">Dia dos Pais</span>
+                    <br>Meu Pai
+                </h1>
+                <p class="hero-subtitle">Desenvolvendo soluções com paixão pelo rock 'n' roll, velocidade e tecnologia.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('programming')">
+                        <i class="fas fa-code"></i> Ver Código
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('inspirations')">
+                        <i class="fas fa-star"></i> Inspirações
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card programming">
+                    <i class="fas fa-laptop-code"></i>
+                    <span>Code</span>
+                </div>
+                <div class="floating-card rock">
+                    <i class="fas fa-guitar"></i>
+                    <span>Rock</span>
+                </div>
+                <div class="floating-card senna">
+                    <i class="fas fa-trophy"></i>
+                    <span>Senna</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="programming" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-code"></i>
+                    Mundo da Programação
+                </h2>
+                <div class="programming-content">
+                    <div class="programming-message">
+                        <div class="programming-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="message-text">
+                            <p>Meu Pai você me inspirou tanto a entrar no mundo da tecnologia, principalmente na parte de programação, eu só tenho que te agradecer por me dar suporte e mostrar essa área para mim, muito obrigado!</p>
+                        </div>
+                        <div class="programming-heart">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="inspirations" class="section inspirations-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-star"></i>
+                    Minhas Inspirações
+                </h2>
+                
+                <div class="inspirations-grid">
+                    <div class="inspiration-card rock">
+                        <div class="inspiration-header">
+                            <i class="fas fa-music"></i>
+                            <h3>Rock</h3>
+                        </div>
+                        <p>Você ama o Rock desde criança e eu também amo. Assim como no rock, a vida é feita de altos e baixos, mas com você ao meu lado, cada riff vira um momento inesquecível.</p>
+                        <div class="inspiration-quote">
+                            <blockquote>"O Rock é mais que um estilo, é uma união"</blockquote>
+                        </div>
+                    </div>
+                    
+                    <div class="inspiration-card senna">
+                        <div class="inspiration-header">
+                            <i class="fas fa-trophy"></i>
+                            <h3>Ayrton Senna</h3>
+                        </div>
+                        <p>Ayrton Senna é uma maiores inspiração na vida (Bom eu acho, porque na minha vida também). Sua filosofia de perfeição, determinação e coragem me motiva todos os dias a buscar a excelência em tudo que você faz.</p>
+                        <div class="inspiration-quote">
+                            <blockquote>"Se você não consegue fazer algo com perfeição, não vale a pena fazer."</blockquote>
+                            <cite>- Ayrton Senna</cite>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="inspirations-photos">
+                    <h3>Momentos Especiais</h3>
+                    <div class="photo-grid">
+                        <div class="photo-item">
+                            <img src="pai1.jpg" alt="Momento especial com o pai" class="inspiration-photo">
+                            <div class="photo-caption">
+                                <i class="fas fa-heart"></i>
+                                <span>Inspiração e amor</span>
+                            </div>
+                        </div>
+                        <div class="photo-item">
+                            <img src="pai2.jpg" alt="Outro momento especial" class="inspiration-photo">
+                            <div class="photo-caption">
+                                <i class="fas fa-star"></i>
+                                <span>Memórias preciosas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="father" class="section father-section">
+            <div class="container">
+                <h2 class="section-title">
+                    <i class="fas fa-heart"></i>
+                    Homenagem ao Melhor Pai do Mundo
+                </h2>
+                <div class="father-content">
+                    <div class="father-message">
+                        <div class="heart-animation">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Para o Meu Pai</h3>
+                        <p class="father-text">
+                            Meu Pai, você é o meu herói, meu exemplo e minha inspiração. 
+                            Sua dedicação, sabedoria e amor incondicional me fizeram a pessoa que sou hoje. 
+                            Você me ensinou que com trabalho duro e determinação, posso conquistar qualquer sonho.
+                        </p>
+                        <p class="father-text">
+                            Sua paixão pela programação me inspirou a seguir o mesmo caminho, 
+                            e seu amor pelo Rock e Ayrton Senna me ensinou sobre perseverança e excelência. 
+                            Você é o melhor pai do mundo, e eu sou eternamente grato por ter você na minha vida.
+                        </p>
+                        <div class="father-signature">
+                            <span>Com todo o meu amor, EU TE AMO!</span>
+                            <span class="signature">Seu Filho Nick Priole</span>
+                        </div>
+                    </div>
+                    <div class="father-visual">
+                        <div class="family-symbols">
+                            <div class="symbol">
+                                <i class="fas fa-home"></i>
+                                <span>Família</span>
+                            </div>
+                            <div class="symbol">
+                                <i class="fas fa-hands-helping"></i>
+                                <span>Suporte</span>
+                            </div>
+                            <div class="symbol">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Inspiração</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-code"></i>
+                    <span>Dias do Pais</span>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Início</a>
+                    <a href="#programming">Programação</a>
+                    <a href="#inspirations">Inspirações</a>
+                    <a href="#father">Homenagem</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Dias do Pais. Desenvolvido com ❤️ e muito código.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
